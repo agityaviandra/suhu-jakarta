@@ -136,7 +136,7 @@ export default defineComponent({
       this.isLoading = true;
       this.error = null;
       
-      const endpointUrl = 'https://api.open-meteo.com/v1/forecast?latitude=-6.2&longitude=106.8&hourly=temperature_2m';
+      const endpointUrl = `${import.meta.env.VITE_API_ENDPOINT}` + `/forecast?latitude=-6.2&longitude=106.8&hourly=temperature_2m`;
       const resData = new EndPointAccess(endpointUrl);
       
       resData.getRes()
